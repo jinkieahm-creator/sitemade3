@@ -1,0 +1,135 @@
+@charset "utf-8";
+
+* {margin:0; padding: 0;}
+li {list-style:none;}
+a {text-decoration:none; color:inherit}
+img {vertical-align: middle;}
+ul:after {content:''; display:block; clear:both}
+
+/**헤더**/
+header { width: 900px; margin:auto;}
+
+header h1 {text-align: center; }
+h1 img {margin-top: 20px;width: 20%;}
+
+header #menus {margin-top:10px;
+overflow: hidden;}
+
+.title  {font-family:"Dancing Script"; cursive}
+
+.top_menu{float: right; margin-right: -300px;
+  margin-top: -70px;
+}
+.top_menu a {padding:10px 10px; font-size: 12px;}
+
+.left_menu{
+  float: left;margin-left: -400px;
+  margin-top: -70px;
+  padding: 10px 20px;}
+
+header nav > ul {
+  overflow:hidden;}
+header nav > ul > li {float:left;}
+header nav > ul >li > a {
+  display: block;
+  color:inherit;
+  }
+
+.list{float: left; margin-left: -300px;, margin-bottom: 10px ;
+margin-top: 10px;}
+
+nav {height:20px; text-align:left;
+}
+nav .list { display:inline-block}
+.list > li {float:left; line-height: 50px;
+  margin-top: 30px; margin-left: 40px;}
+.list > li > a {font-size:12px;}
+
+.s1{color: rgb(250, 49, 49)}
+.s2{color: rgb(61, 88, 240)}
+.s3{color: rgb(247, 69, 238)}
+
+
+/*메인 */
+
+#mainVisual { 
+  text-align: center;}
+
+#mainVisual img {margin-top: 0px;  max-width:100%}
+
+h2 { font-size: 15px; text-align: center; margin: 50px 0 20px;
+margin-top: 100px;}
+h2 {  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 500;
+  font-style: normal;}
+
+video{width:1300px; margin: auto;display:block;}
+
+.ad {width:1300px; margin:0 auto 70px;}
+.ad li{float:left;}
+.ad li+li {margin-left:20px;}
+.ad img {margin-bottom:10px;}
+.ad img {margin-top:80px;}
+
+
+#banner {width:900px; margin:70px auto;}
+#banner > * {float:left; width:400px; margin-left:10px;}
+#banner > *:first-child {margin-left:0;}
+#banner img {margin-bottom:10px;}
+#banner:after{content:''; display:block; clear:both}
+
+.abc {padding: 50px 0;}
+.abcTitle {text-align: center; font-size: 24px; font-weight:normal; margin-bottom: 20px;}
+
+.abcCard {width:1300px; margin:50px auto;}
+.abcCard li {float:left; width:25%; 
+  padding:10px; box-sizing: border-box; }
+.abcCard li a {display:block;}
+
+.abcCard img {width:100%; margin-bottom:-60px; margin-top: 50px;}
+
+.review{font-size: 13px; color:rgb(180, 180, 180);}
+
+.contents {padding: 50px 0;}
+.conTitle {text-align: center; font-size: 24px; font-weight:normal; margin-bottom: 20px;}
+
+.plus img { float:right ; width: 60px;  margin-right: 30px;}
+
+h3 {font-size: 40px; }
+h5 {font-size: 15px; color:rgb(100, 100, 100); margin-top: 10px;}
+
+.conCard {width:1500px; margin:50px auto;}
+.conCard li {float:left; width:300px; 
+  padding:10px; box-sizing: border-box; }
+.conCard li a {display:block;}
+
+.conCard img {width:100%; }
+.cardTitle {font-size: 15px; margin: 10px 0;}
+.cardSIze{font-size: 11px;color:rgb(32, 32, 32);height: 60px;}
+.cardPrice{font-size: 15px;color:rgb(0, 0, 0);margin-top: 10%; font-weight: bold;}
+.cardPrice strong {color: rgb(255, 123, 0); font-size: 15px; margin-left: 5px;}
+
+
+/*푸터 */
+
+footer{font-size:12px;
+border-top:1.5px solid #adadad;}
+
+footer > div {padding:50px 0;}
+footer > div>  ul {
+  width: 1300px; margin:auto;}
+footer > div > ul > li { float:left;width: 25%; box-sizing: border-box; padding-left: 90px;}
+
+footer h3 {font-weight: normal; margin-bottom: 20px;  font-size: 18px;}
+footer strong {font-size: 18px; margin-bottom: 10px; display: block;}
+
+.aboutus {margin-left: 210px; 
+  padding: 50x 0; 
+  font-size: 12px;
+  color:rgb(0, 0, 0); line-height: 1.5;margin-bottom: 60px;} 
+
+.odd { text-align:center ;border-top:1.5px solid #adadad;
+  border-bottom:1.5px solid #adadad;  padding:10px 10px;}
+
+.address {text-align: center; padding: 30px 0; font-size: 12px;color:rgb(46, 46, 46); line-height: 1.5;} 
+
